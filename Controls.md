@@ -6,6 +6,6 @@ Menu: Esc.
 Switch PowerUps (when unlocked): {1-2-3-4-5}  
 Use certain powerUps (when unlocked) : Q  
   
-Menu Interactions:  
+Menu Interactions & Fight:  
 Move: Keyboard Arrows (Left & Right)  
 Select : Enter   
