@@ -6,6 +6,13 @@ Menu: Esc.
 Switch PowerUps (when unlocked): {1-2-3-4-5}  
 Use certain powerUps (when unlocked) : Q  
   
-Menu Interactions & Fight:  
+Menu Interactions  
 Move: Keyboard Arrows (Left & Right)  
-Select : Enter   
+Select : Enter
+
+Fight:
+Spacebar to attack
+
+* **Water Physic**
+
+infinte jump with spacebar   
